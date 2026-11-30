@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "providers": {
     "anthropic": [
       {
@@ -117,10 +117,6 @@
       {
         "id": "claude-sonnet-4.5",
         "displayName": "Anthropic: Claude Sonnet 4.5"
-      },
-      {
-        "id": "claude-sonnet-4.5:batch",
-        "displayName": "Anthropic: Claude Sonnet 4.5 (batch)"
       },
       {
         "id": "claude-opus-4.1",
