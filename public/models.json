@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "providers": {
     "anthropic": [
       {
@@ -469,10 +469,6 @@
         "displayName": "OpenAI: o3 (batch)"
       },
       {
-        "id": "o4-mini:batch",
-        "displayName": "OpenAI: o4 Mini (batch)"
-      },
-      {
         "id": "gpt-4.1",
         "displayName": "OpenAI: GPT-4.1"
       },
@@ -491,14 +487,6 @@
       {
         "id": "gpt-4.1-nano",
         "displayName": "OpenAI: GPT-4.1 Nano"
-      },
-      {
-        "id": "gpt-4.1-nano:batch",
-        "displayName": "OpenAI: GPT-4.1 Nano (batch)"
-      },
-      {
-        "id": "o3-mini:batch",
-        "displayName": "OpenAI: o3 Mini (batch)"
       },
       {
         "id": "gpt-4o-2024-11-20",
@@ -531,10 +519,6 @@
       {
         "id": "gpt-4o:batch",
         "displayName": "OpenAI: GPT-4o (batch)"
-      },
-      {
-        "id": "gpt-4-turbo:batch",
-        "displayName": "OpenAI: GPT-4 Turbo (batch)"
       },
       {
         "id": "gpt-3.5-turbo-0613",
@@ -845,6 +829,10 @@
       {
         "id": "deepseek-v4.1-flash-1017:batch",
         "displayName": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)"
+      },
+      {
+        "id": "deepseek-v4.1-flash-1017:tee",
+        "displayName": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)"
       },
       {
         "id": "deepseek-v4.1-flash",
