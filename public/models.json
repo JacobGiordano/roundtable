@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "providers": {
     "anthropic": [
       {
@@ -9,6 +9,18 @@
       {
         "id": "claude-fable-5.2:batch",
         "displayName": "Anthropic: Claude Fable 5.2 (batch)"
+      },
+      {
+        "id": "claude-mythos-5.2",
+        "displayName": "Anthropic: Claude Mythos 5.2"
+      },
+      {
+        "id": "claude-mythos-5",
+        "displayName": "Anthropic: Claude Mythos 5"
+      },
+      {
+        "id": "claude-mythos-5.1",
+        "displayName": "Anthropic: Claude Mythos 5.1"
       },
       {
         "id": "claude-haiku-5.5",
@@ -159,6 +171,10 @@
       {
         "id": "gpt-6.2-sol:batch",
         "displayName": "OpenAI: GPT-6.2 Sol (batch)"
+      },
+      {
+        "id": "gpt-5.6-cyber",
+        "displayName": "OpenAI: GPT-5.6 Cyber"
       },
       {
         "id": "gpt-6.1-terra-pro",
