@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "providers": {
     "anthropic": [
       {
@@ -535,18 +535,6 @@
       {
         "id": "gpt-4o:batch",
         "displayName": "OpenAI: GPT-4o (batch)"
-      },
-      {
-        "id": "gpt-3.5-turbo-0613",
-        "displayName": "OpenAI: GPT-3.5 Turbo (older v0613)"
-      },
-      {
-        "id": "gpt-3.5-turbo-16k",
-        "displayName": "OpenAI: GPT-3.5 Turbo 16k"
-      },
-      {
-        "id": "gpt-4",
-        "displayName": "OpenAI: GPT-4"
       }
     ],
     "google": [
@@ -765,10 +753,6 @@
         "displayName": "Mistral: Mistral Small 4 (batch)"
       },
       {
-        "id": "devstral-2512",
-        "displayName": "Mistral: Devstral 2 2512"
-      },
-      {
         "id": "ministral-14b-2512",
         "displayName": "Mistral: Ministral 3 14B 2512"
       },
@@ -813,28 +797,12 @@
         "displayName": "Mistral: Mistral Small 3.1 24B"
       },
       {
-        "id": "mistral-saba",
-        "displayName": "Mistral: Saba"
-      },
-      {
         "id": "mistral-small-24b-instruct-2501",
         "displayName": "Mistral: Mistral Small 3"
       },
       {
-        "id": "mistral-large-2407",
-        "displayName": "Mistral Large 2407"
-      },
-      {
         "id": "mistral-nemo",
         "displayName": "Mistral: Mistral Nemo"
-      },
-      {
-        "id": "mixtral-8x22b-instruct",
-        "displayName": "Mistral: Mixtral 8x22B Instruct"
-      },
-      {
-        "id": "mistral-large",
-        "displayName": "Mistral Large"
       }
     ],
     "deepseek": [
