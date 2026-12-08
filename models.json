@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "providers": {
     "anthropic": [
       {
@@ -539,6 +539,10 @@
     ],
     "google": [
       {
+        "id": "gemini-nano-banana-3",
+        "displayName": "Google: Nano Banana 3"
+      },
+      {
         "id": "gemini-4-neon",
         "displayName": "Google: Gemini 4 Neon"
       },
@@ -583,6 +587,10 @@
         "displayName": "Google: Nano Banana 2.1"
       },
       {
+        "id": "gemini-nano-banana-2.1:batch",
+        "displayName": "Google: Nano Banana 2.1 (batch)"
+      },
+      {
         "id": "gemini-3.8-flash",
         "displayName": "Google: Gemini 3.8 Flash"
       },
@@ -619,6 +627,10 @@
         "displayName": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)"
       },
       {
+        "id": "gemini-3.1-flash-lite-image:batch",
+        "displayName": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)"
+      },
+      {
         "id": "gemini-3.1-flash-image",
         "displayName": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)"
       },
@@ -651,12 +663,20 @@
         "displayName": "Google: Gemma 4 26B A4B  (free)"
       },
       {
+        "id": "gemma-4-26b-a4b-it:tee",
+        "displayName": "Google: Gemma 4 26B A4B  (TEE)"
+      },
+      {
         "id": "gemma-4-31b-it",
         "displayName": "Google: Gemma 4 31B"
       },
       {
         "id": "gemma-4-31b-it:free",
         "displayName": "Google: Gemma 4 31B (free)"
+      },
+      {
+        "id": "gemma-4-31b-it:tee",
+        "displayName": "Google: Gemma 4 31B (TEE)"
       },
       {
         "id": "lyria-3-pro-preview",
