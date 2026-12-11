@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "providers": {
     "anthropic": [
       {
@@ -140,6 +140,14 @@
       }
     ],
     "openai": [
+      {
+        "id": "gpt-6.3-astra",
+        "displayName": "OpenAI: GPT-6.3 Astra"
+      },
+      {
+        "id": "gpt-6.3-astra:batch",
+        "displayName": "OpenAI: GPT-6.3 Astra (batch)"
+      },
       {
         "id": "gpt-6.2-astra-pro",
         "displayName": "OpenAI: GPT-6.2 Astra Pro"
@@ -421,40 +429,16 @@
         "displayName": "OpenAI: gpt-oss-safeguard-20b"
       },
       {
-        "id": "gpt-5-image",
-        "displayName": "OpenAI: GPT-5 Image"
-      },
-      {
-        "id": "gpt-5-pro",
-        "displayName": "OpenAI: GPT-5 Pro"
-      },
-      {
-        "id": "gpt-5-pro:batch",
-        "displayName": "OpenAI: GPT-5 Pro (batch)"
-      },
-      {
         "id": "gpt-5",
         "displayName": "OpenAI: GPT-5"
-      },
-      {
-        "id": "gpt-5:batch",
-        "displayName": "OpenAI: GPT-5 (batch)"
       },
       {
         "id": "gpt-5-mini",
         "displayName": "OpenAI: GPT-5 Mini"
       },
       {
-        "id": "gpt-5-mini:batch",
-        "displayName": "OpenAI: GPT-5 Mini (batch)"
-      },
-      {
         "id": "gpt-5-nano",
         "displayName": "OpenAI: GPT-5 Nano"
-      },
-      {
-        "id": "gpt-5-nano:batch",
-        "displayName": "OpenAI: GPT-5 Nano (batch)"
       },
       {
         "id": "gpt-oss-120b",
@@ -471,18 +455,6 @@
       {
         "id": "gpt-oss-20b:batch",
         "displayName": "OpenAI: gpt-oss-20b (batch)"
-      },
-      {
-        "id": "o3-pro",
-        "displayName": "OpenAI: o3 Pro"
-      },
-      {
-        "id": "o3",
-        "displayName": "OpenAI: o3"
-      },
-      {
-        "id": "o3:batch",
-        "displayName": "OpenAI: o3 (batch)"
       },
       {
         "id": "gpt-4.1",
