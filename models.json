@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "providers": {
     "anthropic": [
       {
@@ -511,6 +511,10 @@
     ],
     "google": [
       {
+        "id": "lyria-4",
+        "displayName": "Google: Lyria 4"
+      },
+      {
         "id": "gemini-nano-banana-3",
         "displayName": "Google: Nano Banana 3"
       },
@@ -801,6 +805,10 @@
       {
         "id": "deepseek-v4.1-flash-1214",
         "displayName": "DeepSeek: DeepSeek V4.1 Flash 1214"
+      },
+      {
+        "id": "deepseek-v4.1-flash-1214:batch",
+        "displayName": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)"
       },
       {
         "id": "deepseek-v4.1-flash-1017",
