@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "providers": {
     "anthropic": [
       {
@@ -725,6 +725,14 @@
     ],
     "mistralai": [
       {
+        "id": "mistral-5-flash",
+        "displayName": "Mistral: Mistral 5 Flash"
+      },
+      {
+        "id": "mistral-5-nano",
+        "displayName": "Mistral: Mistral 5 Nano"
+      },
+      {
         "id": "pixtral-large-2502",
         "displayName": "Mistral: Pixtral Large 2502"
       },
@@ -809,6 +817,10 @@
       {
         "id": "deepseek-v4.1-flash-1214:batch",
         "displayName": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)"
+      },
+      {
+        "id": "deepseek-v4.1-flash-1214:tee",
+        "displayName": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)"
       },
       {
         "id": "deepseek-v4.1-flash-1017",
