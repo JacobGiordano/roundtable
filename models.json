@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "providers": {
     "anthropic": [
       {
@@ -510,6 +510,14 @@
       }
     ],
     "google": [
+      {
+        "id": "gemini-helium",
+        "displayName": "Google: Gemini Helium"
+      },
+      {
+        "id": "gemini-helium:batch",
+        "displayName": "Google: Gemini Helium (batch)"
+      },
       {
         "id": "lyria-4",
         "displayName": "Google: Lyria 4"
