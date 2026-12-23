@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "providers": {
     "anthropic": [
       {
@@ -7,8 +7,16 @@
         "displayName": "Anthropic: Claude Opus 5.6"
       },
       {
+        "id": "claude-opus-5.6:batch",
+        "displayName": "Anthropic: Claude Opus 5.6 (batch)"
+      },
+      {
         "id": "claude-sonnet-5.6",
         "displayName": "Anthropic: Claude Sonnet 5.6"
+      },
+      {
+        "id": "claude-sonnet-5.6:batch",
+        "displayName": "Anthropic: Claude Sonnet 5.6 (batch)"
       },
       {
         "id": "claude-fable-5.2",
@@ -537,6 +545,10 @@
       {
         "id": "gemini-nano-banana-3",
         "displayName": "Google: Nano Banana 3"
+      },
+      {
+        "id": "gemini-nano-banana-3:batch",
+        "displayName": "Google: Nano Banana 3 (batch)"
       },
       {
         "id": "gemini-4-neon",
