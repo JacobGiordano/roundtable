@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "providers": {
     "anthropic": [
       {
@@ -469,6 +469,10 @@
         "displayName": "OpenAI: gpt-oss-120b (batch)"
       },
       {
+        "id": "gpt-oss-120b:tee",
+        "displayName": "OpenAI: gpt-oss-120b (TEE)"
+      },
+      {
         "id": "gpt-oss-20b",
         "displayName": "OpenAI: gpt-oss-20b"
       },
@@ -839,6 +843,10 @@
       {
         "id": "mistral-nemo",
         "displayName": "Mistral: Mistral Nemo"
+      },
+      {
+        "id": "mistral-nemo:tee",
+        "displayName": "Mistral: Mistral Nemo (TEE)"
       }
     ],
     "deepseek": [
@@ -901,6 +909,10 @@
       {
         "id": "deepseek-v3.2",
         "displayName": "DeepSeek: DeepSeek V3.2"
+      },
+      {
+        "id": "deepseek-v3.2:tee",
+        "displayName": "DeepSeek: DeepSeek V3.2 (TEE)"
       },
       {
         "id": "deepseek-v3.2-exp",
