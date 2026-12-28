@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "providers": {
     "anthropic": [
       {
@@ -149,10 +149,6 @@
       {
         "id": "claude-opus-4.1",
         "displayName": "Anthropic: Claude Opus 4.1"
-      },
-      {
-        "id": "claude-opus-4.1:batch",
-        "displayName": "Anthropic: Claude Opus 4.1 (batch)"
       }
     ],
     "openai": [
@@ -699,14 +695,6 @@
         "displayName": "Google: Lyria 3 Clip Preview"
       },
       {
-        "id": "gemini-3.1-flash-lite-preview",
-        "displayName": "Google: Gemini 3.1 Flash Lite Preview"
-      },
-      {
-        "id": "gemini-3.1-flash-image-preview",
-        "displayName": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)"
-      },
-      {
         "id": "gemini-3.1-pro-preview-customtools",
         "displayName": "Google: Gemini 3.1 Pro Preview Custom Tools"
       },
@@ -727,20 +715,12 @@
         "displayName": "Google: Gemini 3 Flash Preview (batch)"
       },
       {
-        "id": "gemini-3-pro-image-preview",
-        "displayName": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)"
-      },
-      {
         "id": "gemini-2.5-flash-image",
         "displayName": "Google: Nano Banana (Gemini 2.5 Flash Image)"
       },
       {
         "id": "gemini-2.5-flash-lite",
         "displayName": "Google: Gemini 2.5 Flash Lite"
-      },
-      {
-        "id": "gemini-2.5-pro-preview",
-        "displayName": "Google: Gemini 2.5 Pro Preview 06-05"
       },
       {
         "id": "gemma-3-4b-it",
